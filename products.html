@@ -13,6 +13,7 @@
       <h1 class="text-4xl text-green-900">GREENDEN</h1>
       <div class="relative group">
         <svg
+        id="menu-icon"
           xmlns="http://www.w3.org/2000/svg"
           fill="none"
           viewBox="0 0 24 24"
@@ -26,27 +27,7 @@
             d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
           />
         </svg>
-        <div
-          class="absolute top-8 right-0 hidden group-hover:block bg-green-200 text-green-700 text-center p-6"
-        >
-          <p
-            class="font-medium text-l border border-black p-3 rounded-2xl cursor-pointer mb-2"
-          >
-            <a href="./home.html">Home</a>
-          </p>
-          <p
-            class="font-medium text-l border border-black p-3 rounded-2xl cursor-pointer mb-2"
-          >
-            <a href="./contacts.html">Contact</a>
-          </p>
-          <p
-            class="font-medium text-l border border-black p-3 rounded-2xl cursor-pointer mb-2"
-          >
-            <a href="./index.html">Logout</a>
-          </p>
-        </div>
       </div>
-
       <ul class="hidden gap-4 text-green-900 md:flex">
         <li>
           <a
@@ -71,9 +52,38 @@
         </li>
       </ul>
     </nav>
+    <section id="sideNav" class="bg-blue-100 fixed top-0 z-20 right-0 transition-all duration-1000" style="width: 50%; height: 100vh; right: -50%;">
+      <div id="close" class="p-5 text-right">
+        <p  class="inline cursor-pointer">X</p>
+      </div>
+      <ul class="  text-green-700 gap-10 items-center flex flex-col">
+        <li>
+          <a
+            href="./home.html"
+            class="transition duration-300 hover:bg-blue-300 hover:text-white p-2 rounded-2xl"
+            >Home</a
+          >
+        </li>
+        <li>
+          <a
+            href="./contacts.html"
+            class="transition duration-300 hover:bg-blue-300 hover:text-white p-2 rounded-2xl"
+            >Contact</a
+          >
+        </li>
+        <li>
+          <a
+            href="./index.html"
+            class="transition duration-300 hover:bg-blue-300 hover:text-white p-2 rounded-2xl"
+            >Logout</a
+          >
+        </li>
+      </ul>
+    </section>
     <section class="text-center m-5">
       <h1 class="text-4xl font-bold text-green-800 pb-5">Our Products</h1>
       <input
+      id="search"
         type="text"
         placeholder="Search for a product"
         class="border border-black rounded-2xl p-2 w-[300px] md:w-[60%]"
@@ -93,18 +103,18 @@
           Find Your Perfect Greenery
         </p>
       </div>
-      <div class="grid grid-cols-2 gap-5 md:grid-cols-5 mt-4">
+      <div id="product-container" class="grid grid-cols-2 gap-5 md:grid-cols-5 mt-4">
         <div class="cursor-pointer">
           <img
             src="./images/flower-5.jpg"
             alt="Sunflower Faux"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Sunflower Faux
-          </p>
+        </h3>
           <p>$150</p>
         </div>
         <div class="cursor-pointer">
@@ -113,11 +123,11 @@
             alt="Daisy Bunch"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Daisy Bunch
-          </p>
+          </h3>
           <p>$70</p>
         </div>
         <div class="cursor-pointer">
@@ -126,11 +136,11 @@
             alt="Hydrangea Bloom"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Hydrangea
-          </p>
+          </h3>
           <p>$170</p>
         </div>
         <div class="cursor-pointer">
@@ -139,11 +149,11 @@
             alt="Sunflower Faux"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Sunflower Faux
-          </p>
+          </h3>
           <p>$130</p>
         </div>
         <div class="cursor-pointer">
@@ -152,11 +162,11 @@
             alt="Bamboo Palm"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Bamboo Palm
-          </p>
+          </h3>
           <p>$60</p>
         </div>
         <div class="cursor-pointer">
@@ -165,11 +175,11 @@
             alt="Dracaena Plant"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Dracaena Plant
-          </p>
+          </h3>
           <p>$80</p>
         </div>
         <div class="cursor-pointer">
@@ -178,11 +188,11 @@
             alt="Fern Bush"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Fern Bush
-          </p>
+          </h3>
           <p>$30</p>
         </div>
         <div class="cursor-pointer">
@@ -191,11 +201,11 @@
             alt="Jade Plant"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Jade Plant
-          </p>
+          </h3>
           <p>$50</p>
         </div>
         <div class="cursor-pointer">
@@ -204,11 +214,11 @@
             alt="Magnolia"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Magnolia
-          </p>
+          </h3>
           <p>$70</p>
         </div>
         <div class="cursor-pointer">
@@ -217,11 +227,11 @@
             alt="Gardenia"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Gardenia
-          </p>
+          </h3>
           <p>$90</p>
         </div>
         <div class="cursor-pointer">
@@ -230,11 +240,11 @@
             alt="Carnation"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Carnation
-          </p>
+          </h3>
           <p>$60</p>
         </div>
         <div class="cursor-pointer">
@@ -243,11 +253,11 @@
             alt="Lavender"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Lavender
-          </p>
+          </h3>
           <p>$120</p>
         </div>
         <div class="cursor-pointer">
@@ -256,11 +266,11 @@
             alt="Philodendron"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Philodendron
-          </p>
+          </h3>
           <p>$30</p>
         </div>
         <div class="cursor-pointer">
@@ -269,11 +279,11 @@
             alt="Fiddle Leaf Fig"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Fiddle Leaf Fig
-          </p>
+          </h3>
           <p>$60</p>
         </div>
         <div class="cursor-pointer">
@@ -282,11 +292,11 @@
             alt="Pothos"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Pothos
-          </p>
+          </h3>
           <p>$40</p>
         </div>
         <div class="cursor-pointer">
@@ -295,11 +305,11 @@
             alt="Spider Plant"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Spider Plant
-          </p>
+          </h3>
           <p>$50</p>
         </div>
         <div class="cursor-pointer">
@@ -308,11 +318,11 @@
             alt="rose"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Rose Plant
-          </p>
+          </h3>
           <p>$40</p>
         </div>
         <div class="cursor-pointer">
@@ -321,11 +331,11 @@
             alt="lilly"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Lily Plant
-          </p>
+          </h3>
           <p>$70</p>
         </div>
         <div class="cursor-pointer">
@@ -334,11 +344,11 @@
             alt="Bougainvillea"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Bougainvillea
-          </p>
+          </h3>
           <p>$40</p>
         </div>
         <div class="cursor-pointer">
@@ -347,11 +357,11 @@
             alt="petal rose"
             class="w-52 h-60 object-cover inline border border-black md:w-70 md:h-75 transition duration-200 transform hover:-translate-y-2"
           />
-          <p
+          <h3
             class="font-bold pt-1 transition duration-200 hover:text-green-500"
           >
             Petal rose Plant
-          </p>
+          </h3>
           <p>$25</p>
         </div>
       </div>
@@ -373,5 +383,6 @@
         class="w-[45px] h-[45px] rounded-[50%]"
       />
     </div>
+    <script src="./product.js"></script>
   </body>
 </html>

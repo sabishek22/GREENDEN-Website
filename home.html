@@ -13,6 +13,7 @@
       <h1 class="text-3xl font-semibold text-green-700">GREENDEN</h1>
       <div class="relative group">
         <svg
+        id="menu-icon"
           xmlns="http://www.w3.org/2000/svg"
           fill="none"
           viewBox="0 0 24 24"
@@ -26,27 +27,7 @@
             d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
           />
         </svg>
-        <div
-          class="absolute top-8 right-0 hidden group-hover:block bg-blue-200 text-green-700 text-center p-6"
-        >
-          <p
-            class="font-medium text-l border border-black p-3 rounded-2xl cursor-pointer mb-2"
-          >
-            <a href="./products.html">Products</a>
-          </p>
-          <p
-            class="font-medium text-l border border-black p-3 rounded-2xl cursor-pointer mb-2"
-          >
-            <a href="./contacts.html">Contact</a>
-          </p>
-          <p
-            class="font-medium text-l border border-black p-3 rounded-2xl cursor-pointer mb-2"
-          >
-            <a href="./index.html">Logout</a>
-          </p>
-        </div>
       </div>
-
       <ul class="hidden gap-4 text-green-700 md:flex">
         <li>
           <a
@@ -71,6 +52,34 @@
         </li>
       </ul>
     </nav>
+    <section id="sideNav" class="bg-blue-100 fixed top-0 z-20 right-0 transition-all duration-1000" style="width: 50%; height: 100vh; right: -50%;">
+      <div id="close" class="p-5 text-right">
+        <p  class="inline cursor-pointer">X</p>
+      </div>
+      <ul class="  text-green-700 gap-10 items-center flex flex-col">
+        <li>
+          <a
+            href="./products.html"
+            class="transition duration-300 hover:bg-blue-300 hover:text-white p-2 rounded-2xl"
+            >Products</a
+          >
+        </li>
+        <li>
+          <a
+            href="./contacts.html"
+            class="transition duration-300 hover:bg-blue-300 hover:text-white p-2 rounded-2xl"
+            >Contact</a
+          >
+        </li>
+        <li>
+          <a
+            href="./index.html"
+            class="transition duration-300 hover:bg-blue-300 hover:text-white p-2 rounded-2xl"
+            >Logout</a
+          >
+        </li>
+      </ul>
+    </section>
     <section class="bg-blue-100 p-4 flex justify-center gap-4">
       <div>
         <p class="mb-4">
@@ -288,5 +297,6 @@
         class="w-[45px] h-[45px]"
       />
     </div>
+    <script src="./home.js"></script>
   </body>
 </html>
